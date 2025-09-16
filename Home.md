@@ -28,5 +28,5 @@ Una aplicación de escritorio desarrollada en C# que permite gestionar contactos
 - *(aquí puedes agregar imágenes del proyecto)*
 
 **Código completo:**  
-[Enlace al proyecto](./AgendaElectronica)
+https://github.com/Eli-Payano/Portafolio-/tree/main/AgendaElectronica (./AgendaElectronica)
 
