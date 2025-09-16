@@ -31,7 +31,7 @@ Una aplicación de escritorio desarrollada en C# que permite gestionar contactos
 https://github.com/Eli-Payano/Portafolio-/tree/main/AgendaElectronica (./AgendaElectronica)
 
 ## Lenguajes de programación
-- C#, C++, JavaScript, PHP
+- C#, HTML, CSS, JavaScript, PHP
 
 ## Frameworks y Librerías
 - .NET, Windows Forms, Bootstrap (si aplica)
